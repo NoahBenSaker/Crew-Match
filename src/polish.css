@@ -2027,6 +2027,1110 @@ body {
   }
 }
 
+body {
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+:root {
+  --muted: #626476;
+  --muted-soft: #707182;
+}
+
+.nav-label,
+.nav-link:not(.nav-link-active),
+.workspace-label span,
+.profile-summary span,
+.breadcrumb,
+.app-footer,
+.eyebrow,
+.welcome-row p,
+.page-heading > p,
+.section-heading p,
+.student-info > p,
+.school-line,
+.project-card > p,
+.project-tags span,
+.project-footer > span,
+.metric-label,
+.activity-copy p,
+.activity-copy > span,
+.activity-copy small,
+.activity-footer,
+.bottom-nudge p,
+.team-empty-cta p,
+.empty-state,
+.progress-step:not(.progress-step-active),
+.optional-label,
+.form-tip span,
+.builder-controls > span,
+.builder-note p,
+.match-context,
+.match-reasons li,
+.project-meta,
+.apply-project-panel p,
+.interaction-notice,
+.invite-form > p,
+.team-card-heading p,
+.application-copy > span,
+.inbox-empty,
+.status-row,
+.skill-analysis-heading p,
+.skill-coverage-column li span,
+.coverage-empty,
+.freelance-results-heading p,
+.service-results-heading p,
+.opportunity-results-heading p,
+.freelance-results-heading > span,
+.opportunity-results-heading > span,
+.task-client,
+.task-detail-meta,
+.task-skill-tags span,
+.freelance-card-footer,
+.freelance-empty > span,
+.task-detail-modal > p:not(.task-client),
+.opportunity-detail > p,
+.task-interest-note,
+.workspace-project-banner p,
+.tool-card p,
+.next-date,
+.workspace-next p,
+.person-mini > div:nth-child(2) > span,
+.meeting-footnote,
+.service-banner p,
+.service-card p,
+.service-listing-main > p,
+.service-provider > span,
+.service-request-form > p,
+.opportunity-content > p,
+.opportunity-match small,
+.featured-opportunity p,
+.opportunity-organization,
+.opportunity-tile > p,
+.opportunity-detail > span,
+.opportunity-deadline .eyebrow,
+.profile-detail > p,
+.profile-location,
+.profile-bio > p,
+.profile-strength p,
+.profile-footer-note,
+.profile-section-title p,
+.profile-edit-actions > span,
+.profile-project-row p,
+.profile-expertise-field,
+.profile-expertise-card > p,
+.profile-no-skills,
+.workspace-tabs button:not(.workspace-tab-active),
+.checklist-row small,
+.workspace-chat-bubble p,
+.workspace-file-row small,
+.workspace-next-meeting p,
+.workspace-modal-copy,
+.workspace-sent-message small,
+.collaboration-mode-header p,
+.integration-hub-heading p,
+.service-marketplace-heading p,
+.collaboration-mode-description,
+.integration-card p,
+.integration-card > small,
+.auth-story-copy > p,
+.auth-points small,
+.auth-card-heading p,
+.auth-field-hint,
+.auth-demo-note,
+.auth-terms,
+.auth-account-switch,
+.landing-nav-links a,
+.landing-login-link,
+.landing-hero-copy > p,
+.landing-hero-proof p,
+.landing-preview-top,
+.landing-preview-project span,
+.landing-preview-team > div:last-child > span,
+.landing-preview-progress small,
+.landing-floating-note small,
+.landing-trust-row > span,
+.landing-trust-row > div > span,
+.landing-section-heading > p,
+.landing-project-category,
+.landing-project-card > p,
+.landing-project-tags span,
+.landing-project-footer > span,
+.landing-footer-inner > span,
+.landing-footer-inner > div > a {
+  color: var(--muted);
+}
+
+.invite-card > p,
+.section-heading p,
+.student-info > p,
+.activity-copy p,
+.activity-copy > span,
+.project-card > p,
+.bottom-nudge p,
+.team-empty-cta p,
+.builder-controls > span,
+.builder-note p,
+.match-context,
+.match-reasons li,
+.apply-project-panel p,
+.invite-form > p,
+.team-card-heading p,
+.application-copy > span,
+.inbox-empty,
+.status-row,
+.skill-analysis-heading p,
+.skill-coverage-column li span,
+.freelance-results-heading p,
+.service-results-heading p,
+.opportunity-results-heading p,
+.task-detail-meta,
+.workspace-project-banner p,
+.tool-card p,
+.workspace-next p,
+.service-listing-main > p,
+.opportunity-content > p,
+.opportunity-detail > p,
+.profile-detail > p,
+.profile-location,
+.profile-bio > p,
+.profile-strength p,
+.profile-footer-note,
+.profile-expertise-card > p,
+.workspace-chat-bubble p,
+.workspace-file-row small,
+.workspace-next-meeting p,
+.collaboration-mode-header p,
+.integration-hub-heading p,
+.service-marketplace-heading p,
+.collaboration-mode-description,
+.integration-card p,
+.landing-hero-copy > p,
+.landing-hero-proof p,
+.landing-section-heading > p,
+.landing-project-card > p,
+.auth-story-copy > p,
+.auth-points small {
+  color: var(--muted);
+}
+
+.workspace-label span,
+.profile-summary span,
+.breadcrumb,
+.app-footer,
+.eyebrow,
+.metric-label,
+.school-line,
+.project-tags span,
+.project-footer > span,
+.activity-copy p,
+.activity-copy > span,
+.activity-copy small,
+.optional-label,
+.form-tip span,
+.project-meta,
+.freelance-card-footer,
+.task-client,
+.task-detail-meta,
+.task-skill-tags span,
+.freelance-empty > span,
+.profile-location,
+.profile-footer-note,
+.profile-section-title p,
+.profile-edit-actions > span,
+.profile-project-row p,
+.profile-expertise-field,
+.profile-no-skills,
+.checklist-row small,
+.workspace-file-row small,
+.workspace-sent-message small,
+.integration-card > small,
+.auth-field-hint,
+.auth-demo-note,
+.auth-terms,
+.landing-preview-top,
+.landing-preview-project span,
+.landing-preview-team > div:last-child > span,
+.landing-preview-progress small,
+.landing-floating-note small,
+.landing-trust-row > span,
+.landing-trust-row > div > span,
+.landing-project-category,
+.landing-project-tags span,
+.landing-project-footer > span,
+.landing-footer-inner > span,
+.landing-footer-inner > div > a {
+  color: var(--muted-soft);
+}
+
+.workspace-hero-main p,
+.workspace-hero-tags span,
+.workspace-team-bar > span,
+.workspace-team-bar > button,
+.meeting-welcome-copy p,
+.meeting-welcome-points span,
+.hero-content p,
+.hero-link {
+  color: #e8e4ff;
+}
+
+.nav-link {
+  font-size: 13px;
+}
+
+.nav-label,
+.landing-eyebrow,
+.landing-section-kicker {
+  font-size: 9px;
+}
+
+.workspace-label strong,
+.profile-summary strong {
+  font-size: 12px;
+}
+
+.workspace-label span,
+.profile-summary span,
+.invite-card p,
+.invite-card > button {
+  font-size: 11px;
+}
+
+.breadcrumb {
+  font-size: 12px;
+}
+
+.breadcrumb strong {
+  font-size: 12px;
+}
+
+.search-box input,
+.page-search input,
+.auth-input-wrap input {
+  font-size: 12px;
+}
+
+.app-footer,
+.landing-footer-inner > span,
+.landing-footer-inner > div > a {
+  font-size: 10px;
+}
+
+.eyebrow {
+  font-size: 10px;
+}
+
+.welcome-row h1,
+.page-heading h1 {
+  font-size: 34px;
+  line-height: 1.2;
+}
+
+.welcome-row p,
+.page-heading > p,
+.landing-hero-copy > p,
+.auth-story-copy > p {
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.button {
+  font-size: 12px;
+}
+
+.hero-kicker,
+.hero-content p,
+.hero-link {
+  font-size: 10px;
+}
+
+.hero-content h2 {
+  font-size: 28px;
+}
+
+.metric-label,
+.section-heading p,
+.text-link,
+.student-info > p,
+.profile-detail > p,
+.profile-links-panel > a,
+.profile-links-panel > span {
+  font-size: 11px;
+}
+
+.metric-change,
+.match-score,
+.badge,
+.connect-button {
+  font-size: 10px;
+}
+
+.section-heading h2,
+.freelance-results-heading h2,
+.service-results-heading h2,
+.opportunity-results-heading h2,
+.team-card-heading h3 {
+  font-size: 16px;
+}
+
+.student-title h3,
+.student-info h3,
+.teammate-results .student-title h3 {
+  font-size: 13px;
+}
+
+.school-line,
+.project-tags span,
+.project-footer > span,
+.project-meta,
+.match-project-select,
+.match-context,
+.match-reasons li {
+  font-size: 10px;
+}
+
+.project-card h3,
+.freelance-card h3,
+.service-listing-main h3,
+.opportunity-content h2 {
+  font-size: 14px;
+}
+
+.project-card > p,
+.service-card p,
+.opportunity-content > p,
+.bottom-nudge p,
+.team-empty-cta p,
+.analysis-results > p,
+.suggestion-columns li,
+.suggestion-empty,
+.form-tip,
+.task-detail-meta,
+.task-client,
+.freelance-card-footer,
+.task-interest-note,
+.workspace-project-banner p,
+.workspace-next p,
+.workspace-modal-copy,
+.meeting-copy p,
+.meeting-welcome-copy p,
+.service-listing-main > p,
+.service-request-form > p,
+.opportunity-detail > p,
+.opportunity-tile > p,
+.apply-project-panel p,
+.invite-form > p,
+.team-card-heading p,
+.application-copy > span,
+.inbox-empty,
+.status-row,
+.skill-analysis-heading p,
+.skill-coverage-column li span,
+.coverage-empty,
+.freelance-summary > div > div > span,
+.freelance-results-heading p,
+.service-results-heading p,
+.opportunity-results-heading p,
+.task-detail-meta,
+.workspace-chat-bubble p,
+.workspace-file-row small,
+.workspace-next-meeting p,
+.meeting-person-copy small,
+.meeting-person-copy > span,
+.booking-confirmation,
+.upcoming-coffee p,
+.service-welcome p,
+.service-provider > span,
+.opportunity-welcome p,
+.opportunity-organization,
+.opportunity-detail > span,
+.profile-bio > p,
+.profile-strength p,
+.profile-footer-note {
+  font-size: 10px;
+  line-height: 1.65;
+}
+
+.bottom-nudge strong,
+.team-empty-cta strong,
+.analysis-intro strong,
+.suggestion-columns > div > strong,
+.application-copy strong,
+.skill-analysis-heading h4,
+.skill-coverage-column li strong,
+.freelance-summary strong,
+.freelance-empty strong,
+.service-welcome strong,
+.service-provider > strong,
+.service-provider > b,
+.opportunity-welcome strong,
+.opportunity-deadline strong,
+.profile-strength strong,
+.profile-project-row strong,
+.profile-expertise-heading strong,
+.profile-selectable-tag,
+.auth-field,
+.auth-account-switch,
+.auth-demo-login,
+.landing-preview-project strong,
+.landing-preview-team strong,
+.landing-floating-note strong,
+.landing-hero-proof strong,
+.landing-project-card h3,
+.landing-feature-card h3,
+.landing-step h3 {
+  font-size: 12px;
+}
+
+.bottom-nudge > a,
+.team-empty-cta > a,
+.profile-add-skill,
+.profile-edit-actions > span,
+.profile-section-title p,
+.profile-interests-block .profile-section-title p,
+.profile-expertise-block .profile-section-title p,
+.profile-expertise-field,
+.profile-expertise-field textarea,
+.profile-expertise-field select,
+.profile-custom-entry input,
+.profile-custom-entry button,
+.profile-expertise-card > p,
+.profile-no-skills,
+.landing-preview-top,
+.landing-match-pill,
+.landing-preview-project span,
+.landing-preview-team > div:last-child > span,
+.landing-preview-progress small,
+.landing-floating-note small,
+.landing-trust-row > span,
+.landing-trust-row > div > span,
+.landing-project-category,
+.landing-project-card > p,
+.landing-project-tags span,
+.landing-project-footer > span,
+.landing-project-footer > a {
+  font-size: 9px;
+}
+
+.form-label {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.form-label input,
+.form-label textarea,
+.form-label select,
+.profile-detail input,
+.match-project-select {
+  font-size: 12px;
+}
+
+.form-progress,
+.progress-step,
+.analysis-add-button,
+.interaction-notice,
+.application-actions .button,
+.apply-project-panel .button,
+.status-row .badge,
+.featured-label,
+.task-skill-tags span,
+.freelance-card-footer button,
+.featured-opportunity-link,
+.freelance-empty > span,
+.workspace-inline-action,
+.workspace-chat-bubble button,
+.workspace-message-form input,
+.workspace-file-row strong,
+.meeting-welcome-points span,
+.meeting-person-copy strong,
+.booking-time,
+.booking-location,
+.service-listing-top .badge,
+.service-rating,
+.service-provider > button,
+.opportunity-tile-bottom button,
+.opportunity-deadline .eyebrow,
+.profile-strength-polished > a,
+.auth-field-error,
+.auth-field-hint,
+.auth-demo-note,
+.auth-terms,
+.auth-submit,
+.landing-nav-links a,
+.landing-login-link,
+.landing-secondary-cta,
+.landing-text-link,
+.landing-primary-cta,
+.landing-how-cta {
+  font-size: 10px;
+}
+
+.task-content h2,
+.person-mini strong,
+.profile-project-row strong,
+.profile-links-panel > a,
+.profile-links-panel > span,
+.workspace-chat-bubble strong,
+.workspace-tabs button,
+.service-listing-main h3,
+.opportunity-tile h3,
+.featured-opportunity h2,
+.upcoming-coffee h3,
+.meeting-person-copy strong {
+  font-size: 13px;
+}
+
+.workspace-hero-main h2,
+.meeting-copy h2,
+.meeting-welcome-copy h2,
+.featured-opportunity h2 {
+  font-size: 24px;
+}
+
+.workspace-hero-main p,
+.workspace-team-bar > span,
+.workspace-team-bar > button,
+.workspace-tabs button > span,
+.checklist-label,
+.checklist-row small,
+.workspace-chat-bubble strong small,
+.workspace-message-form input,
+.workspace-file-row strong,
+.workspace-file-row small,
+.workspace-next-meeting .eyebrow,
+.workspace-next-meeting h3,
+.workspace-next-meeting p,
+.workspace-toast,
+.workspace-sent-message,
+.workspace-sent-message small,
+.collaboration-mode-description,
+.integration-card p,
+.integration-card > small,
+.integration-card-top .badge,
+.integration-filters button {
+  font-size: 10px;
+}
+
+.progress-ring strong {
+  font-size: 19px;
+}
+
+.profile-location {
+  font-size: 10px;
+}
+
+.profile-detail h2 {
+  font-size: 18px;
+}
+
+.profile-main > .button,
+.profile-edit-actions .button,
+.profile-skills .badge {
+  font-size: 10px;
+}
+
+.landing-hero-copy h1 {
+  font-size: clamp(42px, 5vw, 64px);
+}
+
+.landing-section-heading h2 {
+  font-size: clamp(31px, 3.2vw, 40px);
+}
+
+.landing-final-cta h2 {
+  font-size: 28px;
+}
+
+.landing-project-footer > span,
+.landing-project-footer > a {
+  white-space: normal;
+}
+
+.auth-card-heading h2 {
+  font-size: 19px;
+}
+
+.auth-card-heading p,
+.auth-mode-toggle a {
+  font-size: 11px;
+}
+
+@media (max-width: 800px) {
+  .nav-link {
+    font-size: 14px;
+  }
+
+  .page-content {
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 620px) {
+  body {
+    font-size: 14px;
+  }
+
+  .welcome-row h1,
+  .page-heading h1 {
+    font-size: 29px;
+    line-height: 1.18;
+  }
+
+  .welcome-row p,
+  .page-heading > p {
+    font-size: 12px;
+  }
+
+  .breadcrumb strong {
+    font-size: 12px;
+  }
+
+  .button,
+  .discover-toolbar > .button {
+    font-size: 11px;
+  }
+
+  .metric-label,
+  .section-heading p,
+  .student-info > p,
+  .project-card > p,
+  .bottom-nudge p,
+  .team-empty-cta p,
+  .service-card p,
+  .opportunity-content > p,
+  .profile-bio > p,
+  .profile-strength p {
+    font-size: 11px;
+  }
+
+  .section-heading h2,
+  .freelance-results-heading h2,
+  .service-results-heading h2,
+  .opportunity-results-heading h2 {
+    font-size: 16px;
+  }
+
+  .student-title h3,
+  .student-info h3,
+  .teammate-results .student-title h3 {
+    font-size: 14px;
+  }
+
+  .school-line,
+  .badge,
+  .match-score,
+  .match-reasons li,
+  .project-tags span,
+  .project-footer > span,
+  .project-meta,
+  .task-meta,
+  .task-detail-meta,
+  .task-skill-tags span,
+  .service-listing-main > p,
+  .opportunity-tile > p,
+  .workspace-chat-bubble p,
+  .workspace-file-row small,
+  .checklist-label,
+  .workspace-project-banner p,
+  .application-copy > span {
+    font-size: 10px;
+  }
+
+  .match-reasons {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .match-reasons li {
+    line-height: 1.5;
+  }
+
+  .form-label {
+    font-size: 12px;
+  }
+
+  .form-label input,
+  .form-label textarea,
+  .form-label select,
+  .search-box input,
+  .page-search input {
+    font-size: 13px;
+  }
+
+  .landing-hero-copy h1 {
+    font-size: clamp(37px, 9.5vw, 47px);
+  }
+
+  .landing-hero-copy > p,
+  .landing-section-heading > p,
+  .landing-final-cta p {
+    font-size: 12px;
+  }
+
+  .landing-section-heading h2 {
+    font-size: 30px;
+  }
+
+  .landing-feature-card h3,
+  .landing-step h3,
+  .landing-project-card h3 {
+    font-size: 14px;
+  }
+
+  .landing-feature-card p,
+  .landing-step p,
+  .landing-project-card > p {
+    font-size: 11px;
+  }
+
+  .landing-project-tags span,
+  .landing-project-footer > span,
+  .landing-project-footer > a {
+    font-size: 9px;
+  }
+
+  .landing-final-cta h2 {
+    font-size: 25px;
+  }
+
+  .auth-story-copy h1 {
+    font-size: 31px;
+  }
+
+  .auth-story-copy > p {
+    font-size: 12px;
+  }
+
+  .auth-field,
+  .auth-input-wrap input {
+    font-size: 12px;
+  }
+}
+
+.nav-label,
+.nav-new {
+  font-size: 10px;
+}
+
+.subtle-ai-link,
+.subtle-ai-link span,
+.activity-copy p,
+.activity-copy p strong,
+.activity-copy > span,
+.activity-copy small,
+.activity-footer,
+.bottom-nudge > a,
+.team-empty-cta > a,
+.projects-section .section-title-row .badge,
+.application-row .avatar,
+.profile-project-row p,
+.profile-edit-actions > span,
+.profile-section-title p,
+.profile-interests-block .profile-section-title p,
+.profile-expertise-block .profile-section-title p,
+.upcoming-coffee .eyebrow,
+.upcoming-coffee p,
+.featured-label,
+.skill-analysis-heading > .badge,
+.skill-coverage-column h4 > span,
+.skill-coverage-column li span,
+.coverage-empty,
+.project-meta,
+.featured-opportunity-copy > .eyebrow,
+.featured-opportunity-copy > .badge,
+.opportunity-tile > .eyebrow,
+.opportunity-tile-bottom .badge {
+  font-size: 10px;
+}
+
+.activity-copy p,
+.activity-copy > span,
+.activity-copy small,
+.landing-preview-project span,
+.landing-preview-team > div:last-child > span,
+.landing-preview-progress small,
+.landing-floating-note small {
+  line-height: 1.55;
+}
+
+.landing-section-heading > p,
+.landing-final-cta p {
+  font-size: 12px;
+}
+
+.landing-feature-card p,
+.landing-step p,
+.landing-project-card > p {
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.landing-preview-top,
+.landing-match-pill,
+.landing-project-category,
+.landing-project-tags span,
+.landing-project-footer > span,
+.landing-project-footer > a,
+.landing-hero-proof p,
+.landing-trust-row > span,
+.landing-trust-row > div > span,
+.landing-floating-note small {
+  font-size: 10px;
+}
+
+.landing-avatar-stack span,
+.landing-preview-people span {
+  font-size: 8px;
+}
+
+.landing-preview-people span {
+  font-size: 7px;
+}
+
+.landing-feature-card h3,
+.landing-step h3,
+.landing-project-card h3 {
+  font-size: 14px;
+}
+
+.section-heading {
+  margin-bottom: 17px;
+}
+
+.student-card {
+  padding-top: 13px;
+  padding-bottom: 13px;
+}
+
+.project-card {
+  padding: 15px;
+}
+
+.form-label {
+  margin-bottom: 16px;
+}
+
+@media (max-width: 620px) {
+  .section-heading {
+    margin-bottom: 14px;
+  }
+
+  .student-card {
+    padding-top: 11px;
+    padding-bottom: 11px;
+  }
+
+  .project-card {
+    padding: 14px;
+  }
+
+  .landing-section-heading > p,
+  .landing-final-cta p {
+    font-size: 12px;
+  }
+
+  .landing-feature-card p,
+  .landing-step p,
+  .landing-project-card > p {
+    font-size: 11px;
+  }
+}
+
+:root {
+  --muted: #484b5c;
+  --muted-soft: #56596b;
+}
+
+.nav-label,
+.nav-link:not(.nav-link-active),
+.workspace-label span,
+.profile-summary span,
+.breadcrumb,
+.app-footer,
+.eyebrow,
+.welcome-row p,
+.page-heading > p,
+.section-heading p,
+.student-info > p,
+.school-line,
+.project-card > p,
+.project-tags span,
+.project-footer > span,
+.metric-label,
+.activity-copy p,
+.activity-copy > span,
+.activity-copy small,
+.bottom-nudge p,
+.team-empty-cta p,
+.empty-state,
+.filter-pill:not(.filter-pill-active),
+.progress-step:not(.progress-step-active),
+.form-label .optional-label,
+.form-tip span,
+.builder-controls > span,
+.builder-note p,
+.match-context,
+.match-reasons li,
+.project-meta,
+.back-link,
+.apply-project-panel p,
+.invite-form > p,
+.team-card-heading p,
+.application-copy > span,
+.inbox-empty,
+.status-row,
+.skill-analysis-heading p,
+.skill-coverage-column li span,
+.coverage-empty,
+.freelance-results-heading p,
+.service-results-heading p,
+.opportunity-results-heading p,
+.freelance-results-heading > span,
+.opportunity-results-heading > span,
+.task-client,
+.task-detail-meta,
+.task-skill-tags span,
+.freelance-card-footer,
+.freelance-empty,
+.task-detail-modal > p:not(.task-client),
+.opportunity-detail > p,
+.workspace-project-banner p,
+.tool-card p,
+.next-date,
+.workspace-next p,
+.person-mini > div:nth-child(2) > span,
+.meeting-footnote,
+.service-banner p,
+.service-card p,
+.service-listing-main > p,
+.service-provider > span,
+.service-request-form > p,
+.opportunity-content > p,
+.opportunity-match small,
+.featured-opportunity p,
+.opportunity-organization,
+.opportunity-tile > p,
+.opportunity-detail > span,
+.profile-detail > p,
+.profile-location,
+.profile-bio > p,
+.profile-strength p,
+.profile-footer-note,
+.profile-section-title p,
+.profile-edit-actions > span,
+.profile-project-row p,
+.profile-expertise-field,
+.profile-expertise-card > p,
+.profile-no-skills,
+.profile-add-skill,
+.profile-selectable-tag:not(.profile-selectable-tag-active),
+.workspace-tabs button:not(.workspace-tab-active),
+.checklist-row small,
+.workspace-chat-bubble p,
+.workspace-file-row small,
+.workspace-next-meeting p,
+.workspace-modal-copy,
+.workspace-sent-message small,
+.collaboration-mode-header p,
+.integration-hub-heading p,
+.service-marketplace-heading p,
+.collaboration-mode-description,
+.collaboration-mode-option:not(.collaboration-mode-active),
+.integration-card p,
+.integration-card > small,
+.integration-filters button:not(.integration-filter-active),
+.auth-story-copy > p,
+.auth-points small,
+.auth-card-heading p,
+.auth-field-hint,
+.auth-demo-note,
+.auth-terms,
+.auth-account-switch,
+.landing-nav-links a,
+.landing-login-link,
+.landing-hero-copy > p,
+.landing-hero-proof p,
+.landing-preview-top,
+.landing-preview-project span,
+.landing-preview-team > div:last-child > span,
+.landing-preview-progress small,
+.landing-floating-note small,
+.landing-trust-row > span,
+.landing-trust-row > div > span,
+.landing-section-heading > p,
+.landing-project-category,
+.landing-project-card > p,
+.landing-project-tags span,
+.landing-project-footer > span,
+.landing-footer-inner > span,
+.landing-footer-inner > div > a {
+  color: var(--muted);
+}
+
+.workspace-label span,
+.profile-summary span,
+.breadcrumb,
+.app-footer,
+.eyebrow,
+.metric-label,
+.school-line,
+.project-tags span,
+.project-footer > span,
+.activity-copy p,
+.activity-copy > span,
+.activity-copy small,
+.form-label .optional-label,
+.project-meta,
+.freelance-card-footer,
+.task-client,
+.task-detail-meta,
+.task-skill-tags span,
+.profile-location,
+.profile-footer-note,
+.profile-section-title p,
+.profile-edit-actions > span,
+.profile-project-row p,
+.profile-expertise-field,
+.profile-no-skills,
+.checklist-row small,
+.workspace-file-row small,
+.workspace-sent-message small,
+.integration-card > small,
+.auth-field-hint,
+.auth-demo-note,
+.auth-terms,
+.landing-preview-top,
+.landing-preview-project span,
+.landing-preview-team > div:last-child > span,
+.landing-preview-progress small,
+.landing-floating-note small,
+.landing-trust-row > span,
+.landing-trust-row > div > span,
+.landing-project-category,
+.landing-project-tags span,
+.landing-project-footer > span,
+.landing-footer-inner > span,
+.landing-footer-inner > div > a {
+  color: var(--muted-soft);
+}
+
+.badge:not(.badge-green):not(.badge-purple):not(.badge-orange),
+.button-ghost,
+.profile-more,
+.auth-input-wrap,
+.auth-password-toggle,
+.search-box,
+.search-box input::placeholder,
+.form-label input::placeholder,
+.form-label textarea::placeholder,
+.profile-custom-entry input::placeholder {
+  color: var(--muted);
+}
+
+.hero-link {
+  color: #d7ffdf;
+}
+
 @media (max-width: 900px) {
   .auth-page {
     gap: 24px;
